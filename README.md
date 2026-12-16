@@ -44,7 +44,7 @@
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" /><img src="assets/ai-icons.svg" height="48" alt="Claude, ChatGPT, Qwen" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" /><img src="assets/ai-icons.svg" height="48" alt="Claude, ChatGPT, Qwen, Antigravity" />
 
 </div>
 
